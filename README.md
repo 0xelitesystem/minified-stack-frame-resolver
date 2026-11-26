@@ -109,3 +109,7 @@ No third party code is reproduced in this repository. The Base64 VLQ decoder and
 ## License
 
 MIT. Copyright (c) 2026 RBL Industries LLC.
+
+## More
+
+Part of a catalog of single-file browser tools and plain-language references, all MIT licensed and dependency-free: [0xelitesystem.github.io](https://0xelitesystem.github.io/). Built by [elitesystem.ai](https://elitesystem.ai).
